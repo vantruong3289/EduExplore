@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Trường thành viên | EduExplore</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-gray-50 text-gray-900 dark:bg-gray-950 dark:text-gray-100">
+  <header class="sticky top-0 z-50 flex h-10 items-center justify-center border-b border-gray-200 bg-white dark:border-gray-800 dark:bg-gray-950">
+    <h1 id="page-title" class="text-[17px] font-semibold tracking-tight text-gray-900 dark:text-gray-100">Trường thành viên</h1>
+  </header>
+
+  <main class="w-full">
+    <div class="px-4 py-3">
+      <p id="page-description" class="text-sm text-gray-500 dark:text-gray-400"></p>
+    </div>
+    <div id="member-list" class="w-full divide-y divide-gray-200 dark:divide-gray-800"></div>
+    <p class="px-4 py-4 text-xs text-gray-500 dark:text-gray-400">
+      Danh sách trường đại học thành viên được tổng hợp từ website chính thức của các đại học quốc gia. Nhấn vào một trường để xem trang ngành học mẫu của EduExplore.
+    </p>
+  </main>
+
+  <script>
+    const systems = {
+      vnu: {
+        title: "ĐHQG Hà Nội",
+        description: "9 trường đại học thành viên",
+        schools: [
+          ["Trường Đại học Khoa học Tự nhiên", "hus.vnu.edu.vn"],
+          ["Trường Đại học Khoa học Xã hội và Nhân văn", "ussh.vnu.edu.vn"],
+          ["Trường Đại học Ngoại ngữ", "ulis.vnu.edu.vn"],
+          ["Trường Đại học Công nghệ", "uet.vnu.edu.vn"],
+          ["Trường Đại học Kinh tế", "ueb.vnu.edu.vn"],
+          ["Trường Đại học Giáo dục", " ಶಿಕ್ಷಣ.vnu.edu.vn"],
+          ["Trường Đại học Việt Nhật", "vju.vnu.edu.vn"],
+          ["Trường Đại học Y Dược", "ump.vnu.edu.vn"],
+          ["Trường Đại học Luật", "law.vnu.edu.vn"]
+        ]
+      },
+      vnuhcm: {
+        title: "ĐHQG TP. Hồ Chí Minh",
+        description: "8 trường đại học thành viên",
+        schools: [
+          ["Trường Đại học Bách khoa", "hcmut.edu.vn"],
+          ["Trường Đại học Khoa học Tự nhiên", "hcmus.edu.vn"],
+          ["Trường Đại học Khoa học Xã hội và Nhân văn", "hcmussh.edu.vn"],
+          ["Trường Đại học Quốc tế", "hcmiu.edu.vn"],
+          ["Trường Đại học Kinh tế – Luật", "uel.edu.vn"],
+          ["Trường Đại học Công nghệ Thông tin", "uit.edu.vn"],
+          ["Trường Đại học Khoa học Sức khỏe", "hcmussh.edu.vn"],
+          ["Trường Đại học An Giang", "agu.edu.vn"]
+        ]
+      }
+    };
+
+    const params = new URLSearchParams(window.location.search);
+    const systemKey = params.get("system") || "vnu";
+    const system = systems[systemKey] || systems.vnu;
+
+    document.title = system.title + " | EduExplore";
+    document.getElementById("page-title").textContent = system.title;
+    document.getElementById("page-description").textContent = system.description;
+
+    document.getElementById("member-list").innerHTML = system.schools.map(([name, domain]) => `
+      <a href="majors.html" class="flex items-center gap-4 px-4 py-4 transition hover:bg-gray-50 dark:hover:bg-gray-800">
+        <img src="https://www.google.com/s2/favicons?domain=${domain}&sz=128" alt="" class="h-12 w-12 shrink-0 rounded-lg border border-gray-100 bg-white object-contain p-1 dark:border-gray-700 dark:bg-gray-800">
+        <div class="min-w-0 flex-1">
+          <h2 class="font-semibold text-gray-900 dark:text-gray-100">${name}</h2>
+          <p class="mt-1 text-sm text-gray-500 dark:text-gray-400">Trường đại học thành viên</p>
+        </div>
+        <svg class="h-5 w-5 shrink-0 text-gray-400 dark:text-gray-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m9 18 6-6-6-6"/></svg>
+      </a>
+    `).join("");
+  </script>
+</body>
+</html>
