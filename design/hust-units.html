@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff" id="theme-color">
+  <title>EduExplore | Đơn vị đào tạo HUST</title>
+  <script>tailwind.config = { darkMode: "class" };</script>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-gray-50 text-gray-900 transition-colors dark:bg-black dark:text-gray-100">
+  <header class="sticky top-0 z-50 flex h-12 items-center justify-center border-b border-gray-200 bg-white/95 backdrop-blur dark:border-neutral-800 dark:bg-black/95">
+    <a href="home.html" aria-label="Quay lại trang chủ" title="Quay lại" class="absolute left-3 inline-flex h-8 w-8 items-center justify-center rounded-lg border border-gray-200 bg-white text-gray-600 transition hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-red-500 dark:border-neutral-700 dark:bg-neutral-900 dark:text-gray-300 dark:hover:bg-neutral-800">
+      <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/><path d="M9 12h12"/></svg>
+    </a>
+    <h1 class="text-[17px] font-semibold tracking-tight">Đơn vị đào tạo HUST</h1>
+    <button id="theme-toggle" type="button" aria-label="Chuyển giao diện" title="Chuyển giao diện" class="absolute right-3 inline-flex h-8 w-8 items-center justify-center rounded-lg border border-gray-200 bg-white text-gray-600 transition hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-red-500 dark:border-neutral-700 dark:bg-neutral-900 dark:text-gray-300 dark:hover:bg-neutral-800">
+      <svg id="theme-icon" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+    </button>
+  </header>
+
+  <main class="mx-auto w-full max-w-4xl px-4 py-7 sm:px-6">
+    <div class="mb-7">
+      <p class="text-xs font-semibold uppercase tracking-[0.16em] text-red-700 dark:text-red-400">Hanoi University of Science and Technology</p>
+      <h2 class="mt-2 text-xl font-bold tracking-tight sm:text-2xl">Trường và khoa quản ngành</h2>
+      <p class="mt-1 text-sm leading-6 text-gray-500 dark:text-gray-400">Các đơn vị đào tạo trực thuộc Đại học Bách khoa Hà Nội, được chia thành trường và khoa.</p>
+    </div>
+
+    <section aria-labelledby="schools-heading" class="mb-8">
+      <div class="mb-3 flex items-baseline justify-between gap-3">
+        <h3 id="schools-heading" class="text-lg font-semibold">Trường trực thuộc</h3>
+        <span class="text-xs text-gray-500 dark:text-gray-400">06 đơn vị</span>
+      </div>
+      <ol class="overflow-hidden rounded-xl border border-gray-200 bg-white dark:border-neutral-800 dark:bg-neutral-950">
+        <li class="border-b border-gray-200 last:border-b-0 dark:border-neutral-800">
+          <a href="https://sme.hust.edu.vn/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 p-4 transition-colors hover:bg-gray-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-red-500 dark:hover:bg-neutral-900 sm:p-5">
+            <span class="w-6 shrink-0 text-sm font-semibold tabular-nums text-gray-400">01</span>
+            <div class="flex h-14 w-14 shrink-0 items-center justify-center rounded-lg border border-gray-100 bg-white p-2 dark:border-neutral-700">
+              <img src="https://sme.hust.edu.vn/uploads/sme/logo-dhbk-1-02_130_191.png" alt="Logo hiển thị trên website Trường Cơ khí" class="h-full w-full object-contain">
+            </div>
+            <div class="min-w-0 flex-1">
+              <h4 class="font-semibold leading-6">Trường Cơ khí</h4>
+              <p class="mt-1 text-sm leading-5 text-gray-500 dark:text-gray-400">Đào tạo và nghiên cứu về cơ khí chế tạo, cơ điện tử, cơ khí động lực, ô tô, hàng không và kỹ thuật nhiệt.</p>
+              <span class="mt-2 inline-flex items-center gap-1 text-xs font-medium text-red-700 dark:text-red-400">sme.hust.edu.vn <span aria-hidden="true">↗</span></span>
+            </div>
+            <svg class="h-5 w-5 shrink-0 text-gray-400 dark:text-gray-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+          </a>
+        </li>
+        <li class="border-b border-gray-200 last:border-b-0 dark:border-neutral-800">
+          <a href="https://soict.hust.edu.vn/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 p-4 transition-colors hover:bg-gray-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-red-500 dark:hover:bg-neutral-900 sm:p-5">
+            <span class="w-6 shrink-0 text-sm font-semibold tabular-nums text-gray-400">02</span>
+            <div class="flex h-14 w-14 shrink-0 items-center justify-center rounded-lg border border-gray-100 bg-white p-2 dark:border-neutral-700">
+              <img src="https://hust.edu.vn/uploads/sys/logo-dhbk-1-02_130_191.png" alt="Logo Đại học Bách khoa Hà Nội" class="h-full w-full object-contain">
+            </div>
+            <div class="min-w-0 flex-1">
+              <h4 class="font-semibold leading-6">Trường Công nghệ Thông tin và Truyền thông</h4>
+              <p class="mt-1 text-sm leading-5 text-gray-500 dark:text-gray-400">Tập trung vào khoa học máy tính, kỹ thuật máy tính, trí tuệ nhân tạo, khoa học dữ liệu và công nghệ thông tin.</p>
+              <span class="mt-2 inline-flex items-center gap-1 text-xs font-medium text-red-700 dark:text-red-400">soict.hust.edu.vn <span aria-hidden="true">↗</span></span>
+            </div>
+            <svg class="h-5 w-5 shrink-0 text-gray-400 dark:text-gray-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+          </a>
+        </li>
+        <li class="border-b border-gray-200 last:border-b-0 dark:border-neutral-800">
+          <a href="https://seee.hust.edu.vn/vi/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 p-4 transition-colors hover:bg-gray-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-red-500 dark:hover:bg-neutral-900 sm:p-5">
+            <span class="w-6 shrink-0 text-sm font-semibold tabular-nums text-gray-400">03</span>
+            <div class="flex h-14 w-14 shrink-0 items-center justify-center rounded-lg border border-gray-100 bg-white p-2 dark:border-neutral-700">
+              <img src="https://hust.edu.vn/uploads/sys/logo-dhbk-1-02_130_191.png" alt="Logo Đại học Bách khoa Hà Nội" class="h-full w-full object-contain">
+            </div>
+            <div class="min-w-0 flex-1">
+              <h4 class="font-semibold leading-6">Trường Điện - Điện tử</h4>
+              <p class="mt-1 text-sm leading-5 text-gray-500 dark:text-gray-400">Đào tạo về kỹ thuật điện, tự động hóa, điện tử - viễn thông và kỹ thuật y sinh.</p>
+              <span class="mt-2 inline-flex items-center gap-1 text-xs font-medium text-red-700 dark:text-red-400">seee.hust.edu.vn <span aria-hidden="true">↗</span></span>
+            </div>
+            <svg class="h-5 w-5 shrink-0 text-gray-400 dark:text-gray-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+          </a>
+        </li>
+        <li class="border-b border-gray-200 last:border-b-0 dark:border-neutral-800">
+          <a href="https://scls.hust.edu.vn/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 p-4 transition-colors hover:bg-gray-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-red-500 dark:hover:bg-neutral-900 sm:p-5">
+            <span class="w-6 shrink-0 text-sm font-semibold tabular-nums text-gray-400">04</span>
+            <div class="flex h-14 w-14 shrink-0 items-center justify-center rounded-lg border border-gray-100 bg-white p-2 dark:border-neutral-700">
+              <img src="https://scls.hust.edu.vn/uploads/scls/logo-dhbk-1-02_130_191.png" alt="Logo hiển thị trên website Trường Hóa và Khoa học Sự sống" class="h-full w-full object-contain">
+            </div>
+            <div class="min-w-0 flex-1">
+              <h4 class="font-semibold leading-6">Trường Hóa và Khoa học Sự sống</h4>
+              <p class="mt-1 text-sm leading-5 text-gray-500 dark:text-gray-400">Bao gồm các lĩnh vực hóa học, kỹ thuật hóa học, sinh học, công nghệ thực phẩm và môi trường.</p>
+              <span class="mt-2 inline-flex items-center gap-1 text-xs font-medium text-red-700 dark:text-red-400">scls.hust.edu.vn <span aria-hidden="true">↗</span></span>
+            </div>
+            <svg class="h-5 w-5 shrink-0 text-gray-400 dark:text-gray-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+          </a>
+        </li>
+        <li class="border-b border-gray-200 last:border-b-0 dark:border-neutral-800">
+          <a href="https://smse.hust.edu.vn/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 p-4 transition-colors hover:bg-gray-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-red-500 dark:hover:bg-neutral-900 sm:p-5">
+            <span class="w-6 shrink-0 text-sm font-semibold tabular-nums text-gray-400">05</span>
+            <div class="flex h-14 w-14 shrink-0 items-center justify-center rounded-lg border border-gray-100 bg-white p-2 dark:border-neutral-700">
+              <img src="https://smse.hust.edu.vn/uploads/smse/logo-dhbk-1-02_130_191.png" alt="Logo hiển thị trên website Trường Vật liệu" class="h-full w-full object-contain">
+            </div>
+            <div class="min-w-0 flex-1">
+              <h4 class="font-semibold leading-6">Trường Vật liệu</h4>
+              <p class="mt-1 text-sm leading-5 text-gray-500 dark:text-gray-400">Đào tạo về khoa học và kỹ thuật vật liệu, vật liệu điện tử, dệt may, da giày, thời trang và công nghệ in.</p>
+              <span class="mt-2 inline-flex items-center gap-1 text-xs font-medium text-red-700 dark:text-red-400">smse.hust.edu.vn <span aria-hidden="true">↗</span></span>
+            </div>
+            <svg class="h-5 w-5 shrink-0 text-gray-400 dark:text-gray-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+          </a>
+        </li>
+        <li class="last:border-b-0">
+          <a href="https://sem.hust.edu.vn/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 p-4 transition-colors hover:bg-gray-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-red-500 dark:hover:bg-neutral-900 sm:p-5">
+            <span class="w-6 shrink-0 text-sm font-semibold tabular-nums text-gray-400">06</span>
+            <div class="flex h-14 w-14 shrink-0 items-center justify-center rounded-lg border border-gray-100 bg-white p-2 dark:border-neutral-700">
+              <img src="https://hust.edu.vn/uploads/sys/logo-dhbk-1-02_130_191.png" alt="Logo Đại học Bách khoa Hà Nội" class="h-full w-full object-contain">
+            </div>
+            <div class="min-w-0 flex-1">
+              <h4 class="font-semibold leading-6">Trường Kinh tế</h4>
+              <p class="mt-1 text-sm leading-5 text-gray-500 dark:text-gray-400">Tập trung vào kinh tế, quản lý, quản trị kinh doanh, tài chính và kế toán.</p>
+              <span class="mt-2 inline-flex items-center gap-1 text-xs font-medium text-red-700 dark:text-red-400">sem.hust.edu.vn <span aria-hidden="true">↗</span></span>
+            </div>
+            <svg class="h-5 w-5 shrink-0 text-gray-400 dark:text-gray-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+          </a>
+        </li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="faculties-heading">
+      <div class="mb-3 flex items-baseline justify-between gap-3">
+        <h3 id="faculties-heading" class="text-lg font-semibold">Khoa trực thuộc Đại học</h3>
+        <span class="text-xs text-gray-500 dark:text-gray-400">07 đơn vị</span>
+      </div>
+      <ol class="overflow-hidden rounded-xl border border-gray-200 bg-white dark:border-neutral-800 dark:bg-neutral-950">
+        <li class="border-b border-gray-200 last:border-b-0 dark:border-neutral-800">
+          <div class="flex items-start gap-4 p-4 sm:p-5">
+            <span class="w-6 shrink-0 pt-0.5 text-sm font-semibold tabular-nums text-gray-400">07</span>
+            <div class="min-w-0 flex-1">
+              <h4 class="font-semibold leading-6">Khoa Toán - Tin</h4>
+              <p class="mt-1 text-sm leading-5 text-gray-500 dark:text-gray-400">Giảng dạy và nghiên cứu toán học, toán ứng dụng, tin học và khoa học dữ liệu.</p>
+              <a href="https://fami.hust.edu.vn/" target="_blank" rel="noopener noreferrer" class="mt-2 inline-flex items-center gap-1 text-xs font-medium text-red-700 dark:text-red-400">fami.hust.edu.vn ↗</a>
+            </div>
+          </div>
+        </li>
+        <li class="border-b border-gray-200 last:border-b-0 dark:border-neutral-800">
+          <div class="flex items-start gap-4 p-4 sm:p-5">
+            <span class="w-6 shrink-0 pt-0.5 text-sm font-semibold tabular-nums text-gray-400">08</span>
+            <div class="min-w-0 flex-1">
+              <h4 class="font-semibold leading-6">Khoa Vật lý Kỹ thuật</h4>
+              <p class="mt-1 text-sm leading-5 text-gray-500 dark:text-gray-400">Đào tạo và nghiên cứu vật lý kỹ thuật, kỹ thuật hạt nhân, vật lý y khoa và công nghệ nano.</p>
+              <a href="https://sep.hust.edu.vn/" target="_blank" rel="noopener noreferrer" class="mt-2 inline-flex items-center gap-1 text-xs font-medium text-red-700 dark:text-red-400">sep.hust.edu.vn ↗</a>
+            </div>
+          </div>
+        </li>
+        <li class="border-b border-gray-200 last:border-b-0 dark:border-neutral-800">
+          <div class="flex items-start gap-4 p-4 sm:p-5">
+            <span class="w-6 shrink-0 pt-0.5 text-sm font-semibold tabular-nums text-gray-400">09</span>
+            <div class="min-w-0 flex-1">
+              <h4 class="font-semibold leading-6">Khoa Ngoại ngữ</h4>
+              <p class="mt-1 text-sm leading-5 text-gray-500 dark:text-gray-400">Đảm nhiệm đào tạo ngoại ngữ và phát triển năng lực ngôn ngữ phục vụ học tập, nghiên cứu và nghề nghiệp.</p>
+              <a href="https://sofl.hust.edu.vn/" target="_blank" rel="noopener noreferrer" class="mt-2 inline-flex items-center gap-1 text-xs font-medium text-red-700 dark:text-red-400">sofl.hust.edu.vn ↗</a>
+            </div>
+          </div>
+        </li>
+        <li class="border-b border-gray-200 last:border-b-0 dark:border-neutral-800">
+          <div class="flex items-start gap-4 p-4 sm:p-5">
+            <span class="w-6 shrink-0 pt-0.5 text-sm font-semibold tabular-nums text-gray-400">10</span>
+            <div class="min-w-0 flex-1">
+              <h4 class="font-semibold leading-6">Khoa Khoa học và Công nghệ Giáo dục</h4>
+              <p class="mt-1 text-sm leading-5 text-gray-500 dark:text-gray-400">Kết hợp khoa học giáo dục với công nghệ, thiết kế và phát triển các giải pháp giáo dục.</p>
+              <a href="https://fed.hust.edu.vn/" target="_blank" rel="noopener noreferrer" class="mt-2 inline-flex items-center gap-1 text-xs font-medium text-red-700 dark:text-red-400">fed.hust.edu.vn ↗</a>
+            </div>
+          </div>
+        </li>
+        <li class="border-b border-gray-200 last:border-b-0 dark:border-neutral-800">
+          <div class="flex items-start gap-4 p-4 sm:p-5">
+            <span class="w-6 shrink-0 pt-0.5 text-sm font-semibold tabular-nums text-gray-400">11</span>
+            <div class="min-w-0 flex-1">
+              <h4 class="font-semibold leading-6">Khoa Lý luận Chính trị</h4>
+              <p class="mt-1 text-sm leading-5 text-gray-500 dark:text-gray-400">Giảng dạy các học phần lý luận chính trị cơ bản cho sinh viên toàn Đại học.</p>
+              <a href="https://fpt.hust.edu.vn/" target="_blank" rel="noopener noreferrer" class="mt-2 inline-flex items-center gap-1 text-xs font-medium text-red-700 dark:text-red-400">fpt.hust.edu.vn ↗</a>
+            </div>
+          </div>
+        </li>
+        <li class="border-b border-gray-200 last:border-b-0 dark:border-neutral-800">
+          <div class="flex items-start gap-4 p-4 sm:p-5">
+            <span class="w-6 shrink-0 pt-0.5 text-sm font-semibold tabular-nums text-gray-400">12</span>
+            <div class="min-w-0 flex-1">
+              <h4 class="font-semibold leading-6">Khoa Giáo dục Thể chất</h4>
+              <p class="mt-1 text-sm leading-5 text-gray-500 dark:text-gray-400">Phụ trách giảng dạy, tổ chức hoạt động giáo dục thể chất và rèn luyện thể thao cho sinh viên.</p>
+            </div>
+          </div>
+        </li>
+        <li class="last:border-b-0">
+          <div class="flex items-start gap-4 p-4 sm:p-5">
+            <span class="w-6 shrink-0 pt-0.5 text-sm font-semibold tabular-nums text-gray-400">13</span>
+            <div class="min-w-0 flex-1">
+              <h4 class="font-semibold leading-6">Khoa Giáo dục Quốc phòng và An ninh</h4>
+              <p class="mt-1 text-sm leading-5 text-gray-500 dark:text-gray-400">Phụ trách đào tạo kiến thức, kỹ năng giáo dục quốc phòng và an ninh theo chương trình quy định.</p>
+            </div>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <p class="mt-4 text-xs leading-5 text-gray-500 dark:text-gray-500">Danh sách và tên đơn vị được tổng hợp từ mục “Trường - Khoa quản ngành” trên website chính thức của Đại học Bách khoa Hà Nội. Website của từng đơn vị được liên kết khi có thông tin công bố.</p>
+  </main>
+
+  <footer class="mt-8 border-t border-gray-200 py-5 text-center text-xs text-gray-500 dark:border-neutral-800 dark:text-gray-500">
+    EduExplore · Khám phá hành trình đại học
+  </footer>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const toggle = document.getElementById("theme-toggle");
+      const icon = document.getElementById("theme-icon");
+      const themeColor = document.getElementById("theme-color");
+      const saved = localStorage.getItem("eduexplore-theme");
+      const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+
+      function applyTheme(theme) {
+        const isDark = theme === "dark";
+        root.classList.toggle("dark", isDark);
+        themeColor.setAttribute("content", isDark ? "#000000" : "#ffffff");
+        toggle.setAttribute("aria-label", isDark ? "Chuyển sang giao diện sáng" : "Chuyển sang giao diện tối");
+        toggle.setAttribute("title", isDark ? "Giao diện sáng" : "Giao diện tối");
+        icon.innerHTML = isDark
+          ? '<path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"/>'
+          : '<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/>';
+      }
+
+      applyTheme(saved || (prefersDark ? "dark" : "light"));
+      toggle.addEventListener("click", function () {
+        const nextTheme = root.classList.contains("dark") ? "light" : "dark";
+        localStorage.setItem("eduexplore-theme", nextTheme);
+        applyTheme(nextTheme);
+      });
+    })();
+  </script>
+</body>
+</html>
