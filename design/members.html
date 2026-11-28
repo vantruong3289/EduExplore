@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light dark">
   <title>Trường thành viên | EduExplore</title>
+  <script>tailwind.config = { darkMode: "class" };</script>
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body class="min-h-screen bg-gray-50 text-gray-900 dark:bg-gray-950 dark:text-gray-100">
@@ -13,6 +14,7 @@
       <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M15 18l-6-6 6-6M9 12h12"/></svg>
     </button>
     <h1 id="page-title" class="text-[17px] font-semibold tracking-tight text-gray-900 dark:text-gray-100">Trường thành viên</h1>
+    <button id="theme-toggle" type="button" aria-label="Chuyển giao diện" title="Chuyển giao diện" class="absolute right-3 inline-flex h-8 w-8 items-center justify-center rounded-md border border-gray-200 bg-white text-gray-600 transition hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-blue-500 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-300 dark:hover:bg-gray-800"><svg id="theme-icon" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path stroke-linecap="round" d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg></button>
   </header>
 
   <main class="w-full">
@@ -77,5 +79,6 @@
       </a>
     `).join("");
   </script>
+<script>(function(){const root=document.documentElement;const saved=localStorage.getItem("eduexplore-theme");const prefers=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;root.classList.toggle("dark",(saved||(prefers?"dark":"light"))==="dark");const toggle=document.getElementById("theme-toggle");const icon=document.getElementById("theme-icon");function refresh(){const dark=root.classList.contains("dark");toggle.setAttribute("aria-label",dark?"Chuyển sang giao diện sáng":"Chuyển sang giao diện tối");toggle.setAttribute("title",dark?"Giao diện sáng":"Giao diện tối");icon.innerHTML=dark?'<path stroke-linecap="round" stroke-linejoin="round" d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"/>':'<circle cx="12" cy="12" r="4"/><path stroke-linecap="round" d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/>';}refresh();toggle.addEventListener("click",function(){const next=root.classList.contains("dark")?"light":"dark";root.classList.toggle("dark",next==="dark");localStorage.setItem("eduexplore-theme",next);refresh();});})();</script>
 </body>
 </html>
