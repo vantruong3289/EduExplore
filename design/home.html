@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff" id="theme-color">
   <title>EduExplore | Trường đại học</title>
   <script>tailwind.config = { darkMode: "class" };</script>
   <script src="https://cdn.tailwindcss.com"></script>
@@ -45,12 +46,14 @@
       const root = document.documentElement;
       const toggle = document.getElementById("theme-toggle");
       const icon = document.getElementById("theme-icon");
+      const themeColor = document.getElementById("theme-color");
       const saved = localStorage.getItem("eduexplore-theme");
       const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
 
       function applyTheme(theme) {
         const isDark = theme === "dark";
         root.classList.toggle("dark", isDark);
+        themeColor.setAttribute("content", isDark ? "#000000" : "#ffffff");
         toggle.setAttribute("aria-label", isDark ? "Chuyển sang giao diện sáng" : "Chuyển sang giao diện tối");
         toggle.setAttribute("title", isDark ? "Giao diện sáng" : "Giao diện tối");
         icon.innerHTML = isDark
